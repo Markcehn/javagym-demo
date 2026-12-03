@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "pkill -u \"$USER\" -f '[c]hrom' || true"
+          }
+        ]
+      }
+    ]
+  }
+}

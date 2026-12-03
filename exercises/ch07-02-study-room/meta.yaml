@@ -1,0 +1,16 @@
+id: ch07-02-study-room
+title: 自习室预约
+chapter: ch07
+order: 2
+difficulty: 2
+topics: [逻辑运算符, 短路求值与 null 检查, 区间边界]
+version: 1
+requirements:
+  - text: 学号有效、时间合适时返回 "预约成功"
+    tests: [weekdaySuccess, weekendSuccess]
+  - text: 学号是 null 或长度不是 8 时返回 "学号无效"，不抛异常，并且优先于时间检查
+    tests: [nullId, wrongLength, invalidIdBeatsTime]
+  - text: 工作日 8~21 点、周末 9~17 点可以预约，开放时间两端都算对
+    tests: [weekdayBoundaries, weekendBoundaries]
+  - text: 一天中其他时间返回 "不在开放时间"
+    tests: [extremeHours]

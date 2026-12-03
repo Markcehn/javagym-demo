@@ -1,0 +1,16 @@
+id: ch21-03-repair-tag-ring
+title: 修车铺的环形挂钩架
+chapter: ch21
+order: 3
+difficulty: 3
+topics: [环形数组, first 与 last, 取余运算, 数组扩容]
+version: 1
+requirements:
+  - text: 先挂先修，toString 按队头到队尾列出
+    tests: [fifoBasic, longMixedRun]
+  - text: 空队列下标为 -1、dequeue 返回 null；只剩一个元素时取走后回到 -1
+    tests: [emptyAndSingle]
+  - text: 下标走到末尾时绕回 0（last < first 也能正常工作）
+    tests: [wrapAround]
+  - text: 满了时容量翻倍，从 first 开始按顺序复制（包括绕圈状态和容量为 1）
+    tests: [growNotWrapped, growWhileWrapped, capacityOne]

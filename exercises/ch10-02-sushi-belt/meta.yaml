@@ -1,0 +1,16 @@
+id: ch10-02-sushi-belt
+title: 回转寿司传送带
+chapter: ch10
+order: 2
+difficulty: 2
+topics: [下标循环, 数组作参数, 原地修改数组]
+version: 1
+requirements:
+  - text: 按题目示例，每盘向前移一格，最前面的一盘转到最后
+    tests: [example, otherBelt]
+  - text: 只有两盘时，两盘交换位置
+    tests: [twoPlates]
+  - text: 编号为负数的盘子也照样移动
+    tests: [negativeCodes]
+  - text: 空传送带或只有一盘时，数组保持不变且不报错
+    tests: [emptyBelt, singlePlate]

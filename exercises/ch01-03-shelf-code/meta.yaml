@@ -1,0 +1,16 @@
+id: ch01-03-shelf-code
+title: 仓库货位编号
+chapter: ch01
+order: 3
+difficulty: 2
+topics: [char 与 String, 字符串拼接, 变量]
+version: 1
+requirements:
+  - text: 按 区号-货架号-层号 的格式返回字符串
+    tests: [example, otherShelf]
+  - text: 货架号为 0 时也正确
+    tests: [shelfZero]
+  - text: 区号和层号是数字字符时原样保留
+    tests: [digitChars]
+  - text: 货架号为 int 最大值时也正确
+    tests: [maxShelf]

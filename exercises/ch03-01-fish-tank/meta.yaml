@@ -1,0 +1,16 @@
+id: ch03-01-fish-tank
+title: 鱼缸能装多少水
+chapter: ch03
+order: 1
+difficulty: 1
+topics: [方法的定义与调用, 参数与返回值, 方法里调用方法]
+version: 1
+requirements:
+  - text: volumeCm3 返回长 × 宽 × 高
+    tests: [volumeExample, volumeOther]
+  - text: liters 返回整升数，不足 1 升的部分舍去
+    tests: [litersExample, litersRoundDown, litersTiny]
+  - text: 有一条边是 0 时两个方法都返回 0
+    tests: [zeroEdge]
+  - text: 边长取最大值 1000 时结果正确
+    tests: [maximum]

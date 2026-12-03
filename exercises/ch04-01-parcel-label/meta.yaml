@@ -1,0 +1,16 @@
+id: ch04-01-parcel-label
+title: 快递柜里的包裹
+chapter: ch04
+order: 1
+difficulty: 1
+topics: [属性, 构造方法与 this, private 与 getter]
+version: 1
+requirements:
+  - text: 构造方法把收件人和重量保存到属性里，getter 能读出来
+    tests: [receiverStored, weightStored]
+  - text: getLabel 返回 "收件人:重量g"
+    tests: [labelExample, labelOther]
+  - text: 重量为 0 和 30000 时标签正确
+    tests: [weightEndpoints]
+  - text: 多个包裹各自保存自己的信息，互不影响
+    tests: [separateObjects]

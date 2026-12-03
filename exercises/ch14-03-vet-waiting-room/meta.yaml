@@ -1,0 +1,18 @@
+id: ch14-03-vet-waiting-room
+title: 宠物医院候诊表
+chapter: ch14
+order: 3
+difficulty: 3
+topics: [对象数组排序, 次要排序, compareTo, 部分填充的数组]
+version: 1
+requirements:
+  - text: 按题目示例，紧急程度高的宠物排在前面
+    tests: [example, otherDay]
+  - text: 紧急程度相同时，按名字的字母顺序排
+    tests: [tieByName]
+  - text: 只排前 count 个，后面的空位（null）保持不动，不抛出异常
+    tests: [partiallyFilled]
+  - text: count 为 0 或 1、已经排好时也正确
+    tests: [smallAndSorted]
+  - text: 交换的是原来的对象，不创建新对象
+    tests: [sameObjects]

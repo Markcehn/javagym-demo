@@ -1,0 +1,16 @@
+id: ch16-02-stock-check
+title: 文具店盘点
+chapter: ch16
+order: 2
+difficulty: 2
+topics: [Integer 比较, equals 与 ==, null 检查, 自动拆箱]
+version: 1
+requirements:
+  - text: 按题目示例，数出账本和实点数量一致的货架格数
+    tests: [example]
+  - text: 数量大于 127 时也能正确比较（不能用 == 比较两个 Integer）
+    tests: [largeValues, mixedValues]
+  - text: 任一边是 null 的格子不算一致，两边都是 null 也不算，不抛出异常
+    tests: [nullSlots]
+  - text: 数量为 0 的格子正常比较；空数组返回 0
+    tests: [zeroAndEmpty]

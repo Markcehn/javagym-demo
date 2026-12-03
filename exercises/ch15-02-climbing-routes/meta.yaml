@@ -1,0 +1,16 @@
+id: ch15-02-climbing-routes
+title: 攀岩馆的尝试次数
+chapter: ch15
+order: 2
+difficulty: 2
+topics: [二维数组, 按列求和, 返回 int 数组]
+version: 1
+requirements:
+  - text: 按题目示例，算出每条线路被尝试的总次数
+    tests: [example, otherSession]
+  - text: 行数和列数不相等时，结果长度等于线路数（列数）
+    tests: [nonSquare]
+  - text: 只有一位会员、只有一条线路或只有一格时也正确
+    tests: [smallShapes]
+  - text: 没有会员（空数组）时返回空数组，并且不修改传入的表
+    tests: [emptyAndUnchanged]

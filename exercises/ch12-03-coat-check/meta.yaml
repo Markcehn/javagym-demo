@@ -1,0 +1,16 @@
+id: ch12-03-coat-check
+title: 音乐会衣帽间
+chapter: ch12
+order: 3
+difficulty: 2
+topics: [equalsIgnoreCase, equals 与 ==, null 检查, 数组查找]
+version: 1
+requirements:
+  - text: 按题目示例，找到客人大衣所在的挂钩号
+    tests: [example, otherGuests]
+  - text: 名字大小写不同也算同一个人
+    tests: [differentCase]
+  - text: 第一个和最后一个挂钩也能找到
+    tests: [firstAndLastHook]
+  - text: 跳过空挂钩；找不到、客人名为 null 或空字符串时返回 -1
+    tests: [emptyHooksAndMissing]

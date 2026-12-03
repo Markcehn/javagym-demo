@@ -1,0 +1,18 @@
+id: ch05-02-pet-boarding
+title: 宠物寄养登记
+chapter: ch05
+order: 2
+difficulty: 2
+topics: [null 检查, 空指针异常, 引用类型属性的默认值]
+version: 1
+requirements:
+  - text: 笼位里有带名字的宠物时，guestName 返回宠物名字
+    tests: [normalGuest, emptyStringName]
+  - text: 笼位不存在或笼位是空的，guestName 返回对应提示，不抛异常
+    tests: [noKennel, emptyKennel]
+  - text: 宠物没有名字（null）时返回 "无名宠物"
+    tests: [namelessPet]
+  - text: totalAge 返回两只宠物的年龄之和
+    tests: [totalBoth]
+  - text: totalAge 中 null 的宠物按 0 岁计算
+    tests: [totalWithNull, totalBothNull]

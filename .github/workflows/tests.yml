@@ -1,0 +1,43 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-24.04
+    env:
+      JUNIT_VERSION: "1.14.4"
+      JUNIT_SHA256: "7c6968cbcaf4301c729f202b23b7d736c5d88be625fc7d27ad5d746146a8bc28"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.lock
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.lock -e '.[dev]'
+
+      - name: Download JUnit console launcher
+        run: |
+          jar="vendor/junit-platform-console-standalone-${JUNIT_VERSION}.jar"
+          curl -fsSL -o "$jar" \
+            "https://repo1.maven.org/maven2/org/junit/platform/junit-platform-console-standalone/${JUNIT_VERSION}/junit-platform-console-standalone-${JUNIT_VERSION}.jar"
+          echo "${JUNIT_SHA256}  $jar" | sha256sum -c
+
+      - name: Run tests
+        run: pytest -q
+
+      - name: Validate all exercises
+        run: python -m judge check --all

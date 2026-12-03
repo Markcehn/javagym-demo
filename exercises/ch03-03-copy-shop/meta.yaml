@@ -1,0 +1,16 @@
+id: ch03-03-copy-shop
+title: 校园打印店
+chapter: ch03
+order: 3
+difficulty: 2
+topics: [方法重载, 方法里调用方法, 自动拓宽]
+version: 1
+requirements:
+  - text: cost(pages) 返回打印 1 份的价钱
+    tests: [oneCopy]
+  - text: cost(pages, copies) 返回打印多份的价钱
+    tests: [manyCopies]
+  - text: cost(pages, copies, rate) 返回打折后的价钱
+    tests: [discounted, rateEndpoints]
+  - text: 页数或份数为 0、或取最大值时都正确
+    tests: [zero, maximum]

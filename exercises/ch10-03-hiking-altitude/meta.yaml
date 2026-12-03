@@ -1,0 +1,16 @@
+id: ch10-03-hiking-altitude
+title: 徒步路段的爬升
+chapter: ch10
+order: 3
+difficulty: 2
+topics: [创建新数组, 下标循环, 相邻元素, length 字段]
+version: 1
+requirements:
+  - text: 按题目示例，返回每一段路的高度变化，结果比原数组少一个元素
+    tests: [example, otherHike]
+  - text: 下坡（负数变化）和负海拔也能正确计算
+    tests: [downhill]
+  - text: 只有两个打卡点时，返回只有一个元素的数组
+    tests: [twoPoints]
+  - text: 打卡点少于两个时返回空数组，原数组不被修改
+    tests: [tooFewPoints, inputUnchanged]

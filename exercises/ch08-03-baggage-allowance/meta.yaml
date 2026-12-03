@@ -1,0 +1,16 @@
+id: ch08-03-baggage-allowance
+title: 航班托运行李额度
+chapter: ch08
+order: 3
+difficulty: 2
+topics: [switch 表达式, 箭头写法, String 与 switch]
+version: 1
+requirements:
+  - text: 非会员按舱位代码返回免费额度
+    tests: [economyGroup, otherClasses]
+  - text: 会员在额度上再加 10 公斤
+    tests: [memberBonus]
+  - text: 代码区分大小写，大小写不同返回 -1
+    tests: [caseSensitive]
+  - text: 不认识的代码或空字符串返回 -1，会员也不例外
+    tests: [unknownClass]

@@ -1,0 +1,16 @@
+id: ch17-03-heart-rate-glitches
+title: 清理心率读数
+chapter: ch17
+order: 3
+difficulty: 3
+topics: [遍历中删除, 倒序下标循环, remove(int), List<Integer>]
+version: 1
+requirements:
+  - text: 删掉所有异常读数，返回删掉的个数，正常读数保持原来的顺序
+    tests: [example, otherReadings]
+  - text: 相邻的多个异常读数都要删掉，一个也不能漏
+    tests: [adjacentGlitches]
+  - text: 30 和 220 是正常读数，29 和 221 是异常读数
+    tests: [boundaries]
+  - text: 全部异常、全部正常、空列表都能正确处理
+    tests: [allGlitches, noGlitches, emptyList]

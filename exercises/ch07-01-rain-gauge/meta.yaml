@@ -1,0 +1,14 @@
+id: ch07-01-rain-gauge
+title: 雨量站播报
+chapter: ch07
+order: 1
+difficulty: 1
+topics: [if / else if / else, 条件的先后顺序, 区间边界]
+version: 1
+requirements:
+  - text: 普通降雨量返回正确等级
+    tests: [examples, moderateMiddle]
+  - text: 0 毫米返回 "无雨"，1 毫米返回 "小雨"
+    tests: [zeroAndOne]
+  - text: 正好 10、25、50 毫米时归入更高的等级
+    tests: [boundaryTen, boundaryTwentyFive, boundaryFiftyAndMax]

@@ -1,0 +1,16 @@
+id: ch07-03-tea-cup-label
+title: 奶茶杯贴
+chapter: ch07
+order: 3
+difficulty: 2
+topics: [三元运算符, 条件的先后顺序, 逻辑与 &&, 区间边界]
+version: 1
+requirements:
+  - text: 普通容量按杯型和冷热拼出标签，冷热用三元运算符选择
+    tests: [examples, otherCombinations]
+  - text: 杯型的分界算对：350 是小杯、351 是中杯、500 是中杯、501 是大杯
+    tests: [boundarySmallMedium, boundaryMediumLarge]
+  - text: 热饮超过 500 毫升返回 "热饮没有大杯"
+    tests: [hotNoLarge]
+  - text: 容量为 0 返回 "容量无效"
+    tests: [zeroVolume]

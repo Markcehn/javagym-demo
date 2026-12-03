@@ -1,0 +1,16 @@
+id: ch08-01-trash-schedule
+title: 小区收垃圾日程
+chapter: ch08
+order: 1
+difficulty: 1
+topics: [switch 语句, 分组 case, default]
+version: 1
+requirements:
+  - text: 星期一、四返回 "厨余垃圾"，星期二、五返回 "可回收物"
+    tests: [kitchenWaste, recyclable]
+  - text: 星期三返回 "有害垃圾"
+    tests: [hazardous]
+  - text: 星期六、日返回 "不收垃圾"
+    tests: [weekend]
+  - text: 0、8、负数和很大的数都返回 "无效日期"
+    tests: [justOutside, farOutside]

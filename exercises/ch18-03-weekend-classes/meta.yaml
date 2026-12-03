@@ -1,0 +1,16 @@
+id: ch18-03-weekend-classes
+title: 周末兴趣班
+chapter: ch18
+order: 3
+difficulty: 3
+topics: [HashSet, contains, 交集与差集, TreeSet]
+version: 1
+requirements:
+  - text: 找出两天都签到的学号
+    tests: [bothDaysExample]
+  - text: 找出只在周六签到的学号
+    tests: [onlySaturdayExample]
+  - text: 找出只来一天的学号，并按从小到大排列；其他签到记录也能正确对比
+    tests: [exactlyOneDayExample, otherRecords]
+  - text: 没有共同孩子、孩子完全相同、空数组都能正确处理，不返回 null
+    tests: [noOverlap, sameChildren, emptyArrays]

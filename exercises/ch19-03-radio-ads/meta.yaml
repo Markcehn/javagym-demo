@@ -1,0 +1,16 @@
+id: ch19-03-radio-ads
+title: 电台节目单去广告
+chapter: ch19
+order: 3
+difficulty: 3
+topics: [链表删除, 新的头引用, 连续删除]
+version: 1
+requirements:
+  - text: 删掉中间的广告，其余节目保持原来的顺序和节点
+    tests: [removeMiddle]
+  - text: 开头和结尾的广告也能删掉，返回新的头引用
+    tests: [removeHeadAndTail]
+  - text: 连续挨在一起的多条广告一条也不漏
+    tests: [removeConsecutive]
+  - text: 全是广告时返回 null；没有广告、只有一档或空链表时也正确
+    tests: [removeEverything, nothingToRemove]

@@ -1,0 +1,16 @@
+id: ch09-01-theater-seats
+title: 阶梯剧场的座位数
+chapter: ch09
+order: 1
+difficulty: 1
+topics: [for 循环, 累加, 循环边界]
+version: 1
+requirements:
+  - text: 按题目示例，把每一排的座位数加起来
+    tests: [example, otherTheater]
+  - text: 只有 1 排时，总数就是第一排的座位数
+    tests: [oneRow]
+  - text: 0 排时返回 0
+    tests: [zeroRows]
+  - text: 每排不加座、排数最多时也能算对
+    tests: [noExtraAndMax]

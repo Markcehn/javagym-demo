@@ -1,0 +1,16 @@
+id: ch17-02-bubble-tea-orders
+title: 奶茶店取餐号
+chapter: ch17
+order: 2
+difficulty: 2
+topics: [set 返回旧值, remove(int), remove(Object), List<Integer>]
+version: 1
+requirements:
+  - text: changeOrder 把指定位置换成新号码，并返回被换掉的旧号码
+    tests: [changeOrderReturnsOld]
+  - text: callNext 取走排在最前面的号码并返回它，没人排队时返回 -1
+    tests: [callNextTakesFront, callNextEmpty]
+  - text: cancelOrder 按号码（不是按位置）删除，返回是否删到
+    tests: [cancelByNumber, cancelMissing]
+  - text: 同一个号码出现多次时，cancelOrder 只删第一个
+    tests: [cancelDuplicate]

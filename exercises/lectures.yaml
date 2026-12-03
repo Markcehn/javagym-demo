@@ -1,0 +1,7 @@
+# Lecture n of the course schedule; the sidebar groups chapters by lecture under these titles.
+- number: 1
+  title: 入门
+- number: 2
+  title: 控制结构
+- number: 3
+  title: 数据类型

@@ -1,0 +1,18 @@
+id: ch05-03-transit-card
+title: 公交卡充值与补卡
+chapter: ch05
+order: 3
+difficulty: 2
+topics: [对象参数的值传递, 别名, 实例方法修改状态, null 检查]
+version: 1
+requirements:
+  - text: pay 在余额足够时扣款并返回 true
+    tests: [payEnough, payExactBalance]
+  - text: pay 在余额不足时不扣款并返回 false
+    tests: [payNotEnough]
+  - text: topUp 给传进来的那张卡充值，所有指向它的变量都能看到
+    tests: [topUpChangesCard, aliasSeesChange]
+  - text: replace 返回一张新卡，余额转到新卡，旧卡清零
+    tests: [replaceGivesNewCard]
+  - text: 传入 null 时不抛异常，按规定返回
+    tests: [topUpNull, replaceNull]

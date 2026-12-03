@@ -1,0 +1,16 @@
+id: ch02-02-pickup-check-digit
+title: 取件码校验位
+chapter: ch02
+order: 2
+difficulty: 2
+topics: [取余运算, 整数除法, 运算符优先级]
+version: 1
+requirements:
+  - text: 按权重 1、2、3、4 求加权和，再取除以 10 的余数
+    tests: [example, otherCode, allDigitsMatter]
+  - text: 前面有 0 或中间有 0 的取件码也能正确拆位
+    tests: [leadingZeros, innerZeros]
+  - text: 取件码 0000 返回 0
+    tests: [zero]
+  - text: 最大取件码 9999 结果正确
+    tests: [maximum]

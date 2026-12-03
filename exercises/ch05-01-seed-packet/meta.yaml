@@ -1,0 +1,16 @@
+id: ch05-01-seed-packet
+title: 分装种子袋
+chapter: ch05
+order: 1
+difficulty: 1
+topics: [别名与复制, == 比较引用, new 创建新对象]
+version: 1
+requirements:
+  - text: copyOf 返回一个新的种子袋，改它不影响原来的
+    tests: [copyIsNewObject, copyIsIndependent]
+  - text: 新种子袋的植物名和种子数与原来相同
+    tests: [copyHasSameContent, copyEdgeValues]
+  - text: isSamePacket 对同一个种子袋（别名）返回 true
+    tests: [aliasIsSame]
+  - text: 内容相同但不是同一个种子袋返回 false，null 也能正确判断
+    tests: [twinsAreDifferent, nullCases]

@@ -1,0 +1,16 @@
+id: ch20-01-sketch-undo
+title: 画板的撤销记录
+chapter: ch20
+order: 1
+difficulty: 1
+topics: [栈, 后进先出, 用 List 实现栈]
+version: 1
+requirements:
+  - text: push 之后 pop 按后进先出的顺序返回
+    tests: [popInReverseOrder, singleStroke]
+  - text: peek 只看栈顶不拿走，size 和 isEmpty 正确
+    tests: [peekDoesNotRemove, sizeAndIsEmpty]
+  - text: 空栈上 pop 和 peek 返回 null，之后还能继续使用
+    tests: [emptyReturnsNull]
+  - text: push 和 pop 交替进行时结果也正确
+    tests: [mixedOperations]

@@ -1,0 +1,16 @@
+id: ch18-01-ticket-gate
+title: 检票闸机
+chapter: ch18
+order: 1
+difficulty: 1
+topics: [HashSet, add 的返回值, 统计重复]
+version: 1
+requirements:
+  - text: 重复出现的票号每多出现一次，就算拒绝一次
+    tests: [example, scatteredRepeats]
+  - text: 同一张票扫了很多次，只有第一次放行
+    tests: [allSame, manyScans]
+  - text: 所有票号都不同时返回 0
+    tests: [allDistinct]
+  - text: 空数组返回 0
+    tests: [emptyArray]

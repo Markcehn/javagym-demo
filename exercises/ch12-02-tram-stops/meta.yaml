@@ -1,0 +1,16 @@
+id: ch12-02-tram-stops
+title: 有轨电车坐几站
+chapter: ch12
+order: 2
+difficulty: 2
+topics: [indexOf, 找不到返回 -1, 字符串查找]
+version: 1
+requirements:
+  - text: 按题目示例，算出从上车站到下车站要坐几站
+    tests: [example, otherRides]
+  - text: 上车站在线路第一站、下车站在最后一站时也能算对
+    tests: [firstAndLastStop]
+  - text: 上下车是同一站时返回 0，往回坐时返回 -1
+    tests: [sameStopOrBackwards]
+  - text: 站不在线路上（包括大小写不同、空线路）时返回 -1
+    tests: [stopNotOnRoute]

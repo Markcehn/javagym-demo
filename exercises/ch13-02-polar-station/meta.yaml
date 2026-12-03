@@ -1,0 +1,16 @@
+id: ch13-02-polar-station
+title: 极地考察站最暖的一天
+chapter: ch13
+order: 2
+difficulty: 2
+topics: [最大值, 记录下标, 从第一个元素开始]
+version: 1
+requirements:
+  - text: 按题目示例，找出最暖那天的下标
+    tests: [example, otherReadings]
+  - text: 最暖的一天在第一天或最后一天也能找到
+    tests: [firstAndLast]
+  - text: 全是零下的温度也能正确找到最大值
+    tests: [allNegative]
+  - text: 最高温出现多次时返回最早的一天；只有一天时返回 0
+    tests: [tiesAndSingle]

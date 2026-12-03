@@ -1,0 +1,16 @@
+id: ch17-01-choir-signup
+title: 合唱团报名表
+chapter: ch17
+order: 1
+difficulty: 1
+topics: [ArrayList, add 与 size, contains]
+version: 1
+requirements:
+  - text: 按报名顺序返回名单，重复报名的人只保留第一次
+    tests: [example, otherNames]
+  - text: 名字区分大小写，空字符串跳过不记
+    tests: [caseAndEmpty]
+  - text: 所有人都是同一个名字时，名单里只有一个
+    tests: [allSame]
+  - text: 没有人报名时返回空列表，不能返回 null
+    tests: [emptyArray]

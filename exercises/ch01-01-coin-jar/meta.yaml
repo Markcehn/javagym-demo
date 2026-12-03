@@ -1,0 +1,16 @@
+id: ch01-01-coin-jar
+title: 存钱罐
+chapter: ch01
+order: 1
+difficulty: 1
+topics: [变量, 算术运算]
+version: 1
+requirements:
+  - text: 按 1 元 = 10 角、5 角 = 5 角、1 角 = 1 角换算并求和
+    tests: [example, mixed]
+  - text: 只有一种硬币时也能算对
+    tests: [onlyYiJiao]
+  - text: 空存钱罐返回 0
+    tests: [empty]
+  - text: 每种硬币都达到 100 000 个时结果正确
+    tests: [maximum]

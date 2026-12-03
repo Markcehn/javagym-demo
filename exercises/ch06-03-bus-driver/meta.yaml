@@ -1,0 +1,18 @@
+id: ch06-03-bus-driver
+title: 公交车和司机
+chapter: ch06
+order: 3
+difficulty: 2
+topics: [UML 类图, 关联与多重性, null 检查]
+version: 1
+requirements:
+  - text: Driver 的构造方法和两个 getter 正确
+    tests: [driverGetters]
+  - text: Bus 保存线路名，新车还没有司机（getDriver 返回 null）
+    tests: [busNew]
+  - text: assignDriver 记住传进来的那个司机对象，可以换人、可以传 null 取消，一个司机可以分到多辆车
+    tests: [assignStoresReference, assignReplaceAndRemove, sharedDriver]
+  - text: 有司机并且司机有驾照时 canDepart 返回 true，否则返回 false
+    tests: [canDepartLicensed, canDepartUnlicensed, canDepartNoDriver]
+  - text: describe 返回「线路 路：司机名」，没有司机时显示「无司机」
+    tests: [describeWithDriver, describeNoDriver]

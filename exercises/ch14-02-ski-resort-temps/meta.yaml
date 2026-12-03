@@ -1,0 +1,18 @@
+id: ch14-02-ski-resort-temps
+title: 滑雪场气温榜
+chapter: ch14
+order: 2
+difficulty: 2
+topics: [冒泡排序, 插入排序, 从大到小排序, 原地排序]
+version: 1
+requirements:
+  - text: 按题目示例，把气温从高到低排好
+    tests: [example, otherWeek]
+  - text: 零下的气温也能正确排序
+    tests: [negatives]
+  - text: 已经从高到低、或者正好从低到高时也正确
+    tests: [alreadySortedAndReversed]
+  - text: 有相同气温时也正确
+    tests: [duplicates]
+  - text: 空数组和只有一天的数组不出错
+    tests: [emptyAndSingle]

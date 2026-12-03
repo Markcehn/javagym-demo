@@ -1,0 +1,16 @@
+id: ch19-02-relay-runners
+title: 接力赛临时加人
+chapter: ch19
+order: 2
+difficulty: 2
+topics: [链表插入, 引用赋值顺序, 链表遍历]
+version: 1
+requirements:
+  - text: 在目标节点后面插入新节点，后面的节点一个不丢，原有节点保持不变
+    tests: [insertMiddle, insertAfterHead]
+  - text: 插在最后一个节点后面、或只有一个节点时也正确
+    tests: [insertAtTail, singleNode]
+  - text: 名字重复时只插在第一次出现的节点后面
+    tests: [firstMatchOnly]
+  - text: 找不到目标或链表为空时，链表不变，返回原来的 head
+    tests: [notFoundOrEmpty]

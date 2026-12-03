@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Third-party binaries (see vendor/README.md)
+vendor/*.jar
+
+# Local data and secrets
+data/
+.streamlit/secrets.toml
+.env
+.env.neon
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Course materials and private course exercises (never part of the public repository)
+course-materials/
+exercises/course/
+docs/syllabus-*.md
+.env*
+

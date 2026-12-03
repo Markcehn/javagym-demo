@@ -1,0 +1,16 @@
+id: ch09-03-seedling-tray
+title: 育苗盘的播种图
+chapter: ch09
+order: 3
+difficulty: 3
+topics: [嵌套循环, break, 字符串拼接与换行]
+version: 1
+requirements:
+  - text: 按题目示例，逐行画出播种图，每行末尾有换行
+    tests: [example, otherTray]
+  - text: 种子正好填满整行时，不画多余的空行
+    tests: [exactRows]
+  - text: 种子比格子多时，只画满整个育苗盘
+    tests: [moreSeedsThanCells]
+  - text: 没有种子或没有行时返回空字符串
+    tests: [emptyResults]

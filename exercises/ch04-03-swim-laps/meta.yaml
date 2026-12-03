@@ -1,0 +1,16 @@
+id: ch04-03-swim-laps
+title: 游泳馆的圈数记录
+chapter: ch04
+order: 3
+difficulty: 2
+topics: [构造方法与 this, 实例方法, 静态方法]
+version: 1
+requirements:
+  - text: 构造方法保存姓名，新会员的趟数和距离都是 0
+    tests: [newSwimmer]
+  - text: swim 累加趟数，按自己的泳池长度算出米数和公里数
+    tests: [swimExample, otherPool]
+  - text: 静态方法 lapsFor 和 metersToKm 不用创建对象就能换算
+    tests: [lapsForStatic, metersToKmStatic]
+  - text: 几位会员各自保存泳池长度和趟数
+    tests: [separateSwimmers]

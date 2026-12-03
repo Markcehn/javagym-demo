@@ -1,0 +1,150 @@
+# course: which of the two target courses teaches the chapter: FoP, ItI or both.
+# lecture: the earliest lecture that teaches it (lectures.yaml has the titles).
+# midterm: true if the chapter is in scope for the midterm.
+- id: ch01
+  title: 变量与基本类型
+  order: 1
+  description: 程序骨架、变量的声明与赋值、8 种基本类型、char 与 String、整数溢出
+  course: both
+  midterm: true
+  lecture: 1
+- id: ch02
+  title: 运算符与表达式
+  order: 2
+  description: 整数除法与取余、优先级、强制转换、自动拓宽、复合赋值与自增、字符串拼接、表达式与语句
+  course: both
+  midterm: true
+  lecture: 1
+- id: ch03
+  title: 方法
+  order: 3
+  description: 方法的定义与调用、参数与返回值、void、嵌套调用、static、签名与重载、值传递
+  course: both
+  midterm: true
+  lecture: 1
+- id: ch04
+  title: 类与对象
+  order: 4
+  description: 属性、构造方法、this、private 与 getter、默认构造方法、实例方法与静态方法
+  course: both
+  midterm: true
+  lecture: 1
+- id: ch05
+  title: 引用、别名与 null
+  order: 5
+  description: 引用变量、别名不是复制、== 比较引用、null 与空指针异常、对象参数的值传递、局部变量无默认值
+  course: both
+  midterm: true
+  lecture: 1
+- id: ch06
+  title: UML 类图与 Java
+  order: 6
+  description: 类图三栏结构、可见性符号、name 与类型的顺序、关联与多重性、继承 extends
+  course: both
+  midterm: true
+  lecture: 1
+- id: ch07
+  title: 条件语句
+  order: 7
+  description: if / else if / else、条件的先后顺序、悬空 else、逻辑运算与短路、三元运算符、if (x = true) 陷阱
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch08
+  title: switch
+  order: 8
+  description: 传统 switch 与 break、贯穿、分组 case、default、箭头写法与 switch 表达式
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch09
+  title: 循环
+  order: 9
+  description: while 与 do-while、for、嵌套循环、break 与 continue、死循环与多余的分号
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch10
+  title: 数组基础
+  order: 10
+  description: 创建与初始化、下标 0..length-1、length 字段、下标循环与 for-each、越界异常、数组作参数
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch11
+  title: 数组引用、复制与对象数组
+  order: 11
+  description: 数组变量是引用、别名与 clone / Arrays.copyOf、Arrays.toString、对象数组的 null 空位、数量与容量
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch12
+  title: 字符串
+  order: 12
+  description: length、charAt、indexOf、contains、equals 与 ==、equalsIgnoreCase、Objects.equals
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch13
+  title: 查找与最值
+  order: 13
+  description: 线性查找（下标 / -1 / true·false）、找不到返回 null、最小值从第一个元素开始、多条件筛选
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch14
+  title: 排序
+  order: 14
+  description: 冒泡排序（temp 交换、内层边界逐轮缩小）、插入排序、相等时的次要排序、Arrays.sort
+  course: both
+  midterm: true
+  lecture: 2
+- id: ch15
+  title: 二维数组
+  order: 15
+  description: 数组的数组、new int[r][c]、嵌套循环遍历、行列下标
+  course: ItI
+  midterm: false
+  lecture: 2
+- id: ch16
+  title: 包装类与 Object
+  order: 16
+  description: 泛型不能放基本类型、Integer 与 Character、自动装箱与拆箱、拆箱 null 的空指针异常、Object 的 toString 与 equals
+  course: both
+  midterm: true
+  lecture: 3
+- id: ch17
+  title: List 与 ArrayList
+  order: 17
+  description: 泛型 List、常用方法、set 返回旧值、remove(int) 与 remove(Object)、两种遍历、遍历中删除的异常
+  course: both
+  midterm: true
+  lecture: 3
+- id: ch18
+  title: Set 与 HashSet
+  order: 18
+  description: 无序、不重复、没有下标、add 重复元素返回 false、contains、去重、HashSet 的顺序不可依赖
+  course: both
+  midterm: true
+  lecture: 3
+- id: ch19
+  title: 链表
+  order: 19
+  description: 节点与 next 引用、头引用、单向 / 双向 / 环形链表、插入与删除的顺序、ArrayList 与 LinkedList 的步数对比
+  course: both
+  midterm: true
+  lecture: 3
+- id: ch20
+  title: 栈 Stack
+  order: 20
+  description: 抽象数据类型、后进先出、push / pop / isEmpty、用 ArrayList 实现、用数组和 top 实现、空栈返回 null
+  course: both
+  midterm: true
+  lecture: 3
+- id: ch21
+  title: 队列 Queue
+  order: 21
+  description: 先进先出、enqueue / dequeue、用 List 实现、环形数组的 first / last 与取余、满了扩容
+  course: both
+  midterm: true
+  lecture: 3

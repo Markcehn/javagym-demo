@@ -1,0 +1,16 @@
+id: ch21-01-library-holds
+title: 热门书预约排队
+chapter: ch21
+order: 1
+difficulty: 1
+topics: [队列, 先进先出, 用 List 实现队列]
+version: 1
+requirements:
+  - text: 先预约的先取书：dequeue 按 enqueue 的顺序返回
+    tests: [exampleSequence, interleaved]
+  - text: 队列为空时 dequeue 和 peek 返回 null，不报错，空了还能继续用
+    tests: [emptyQueue, singleElement]
+  - text: peek 只看队头，不改变队列
+    tests: [peekDoesNotRemove]
+  - text: 人多时 size 和出队顺序始终正确
+    tests: [manyReaders]

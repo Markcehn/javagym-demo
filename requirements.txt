@@ -1,0 +1,4 @@
+# Streamlit Community Cloud installs from this file; exact versions live in requirements.lock.
+-r requirements.lock
+# Editable install so app/main.py can import catalog, judge and storage from the repo.
+-e .

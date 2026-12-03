@@ -1,0 +1,16 @@
+id: ch16-01-bird-watching
+title: 湿地观鸟日记
+chapter: ch16
+order: 1
+difficulty: 1
+topics: [Integer 数组, null 空位, 自动拆箱, 整数除法]
+version: 1
+requirements:
+  - text: 按题目示例，求有记录那些天的平均鸟数（向下取整）
+    tests: [example, largeCounts]
+  - text: 记录为 0 的那天也算一天，要参与平均
+    tests: [zeroCounts]
+  - text: null 的那天跳过，第一天或最后一天是 null 也不抛出异常
+    tests: [nullAtEnds]
+  - text: 空数组或全是 null 时返回 0
+    tests: [noRecords]

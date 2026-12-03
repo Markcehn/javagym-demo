@@ -1,0 +1,16 @@
+id: ch20-02-formula-brackets
+title: 计算器的括号检查
+chapter: ch20
+order: 2
+difficulty: 2
+topics: [栈的应用, 括号匹配, 包装类 Character]
+version: 1
+requirements:
+  - text: 括号正确配对（包括嵌套）的公式返回 true
+    tests: [balancedExamples, deepNesting]
+  - text: 种类不同或配对交叉时返回 false
+    tests: [wrongKindOrCrossed]
+  - text: 多出右括号或剩下左括号时返回 false，不抛出异常
+    tests: [extraClosingOrOpening]
+  - text: 空公式和没有括号的公式返回 true
+    tests: [noBrackets]

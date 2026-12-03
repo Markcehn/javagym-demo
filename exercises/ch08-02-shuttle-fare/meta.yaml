@@ -1,0 +1,16 @@
+id: ch08-02-shuttle-fare
+title: 景区观光车票价
+chapter: ch08
+order: 2
+difficulty: 2
+topics: [switch 贯穿, char 与 switch, 累加]
+version: 1
+requirements:
+  - text: 从 C、D 站上车，返回到终点的票价
+    tests: [middleStations]
+  - text: 从 A、B 站上车，把沿途各段票价都加上
+    tests: [earlyStations]
+  - text: 在终点站 E 上车返回 0
+    tests: [terminal]
+  - text: 小写字母和其他字符都返回 -1
+    tests: [lowercase, otherCharacters]

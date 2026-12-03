@@ -1,0 +1,16 @@
+id: ch01-02-heartbeat-counter
+title: 一生的心跳
+chapter: ch01
+order: 2
+difficulty: 1
+topics: [long 类型, 整数溢出, L 后缀]
+version: 1
+requirements:
+  - text: 按 每分钟心跳 × 一年的分钟数 × 年数 计算总次数
+    tests: [oneYear, slowHeart]
+  - text: 0 年返回 0
+    tests: [zeroYears]
+  - text: 结果超过 int 范围时不溢出
+    tests: [example, overInt]
+  - text: 最大输入（心率 200，120 年）结果正确
+    tests: [maximum]

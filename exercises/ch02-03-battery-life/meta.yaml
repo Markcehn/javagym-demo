@@ -1,0 +1,18 @@
+id: ch02-03-battery-life
+title: 充电宝还能用多久
+chapter: ch02
+order: 3
+difficulty: 2
+topics: [强制转换, 小数除法, 整数除法与取余, 字符串拼接]
+version: 1
+requirements:
+  - text: 按「小时数 小时 分钟数 分钟」的格式返回估算结果
+    tests: [example, smallCurrent]
+  - text: 分钟数舍去小数，不四舍五入
+    tests: [truncateNotRound]
+  - text: 电流的小数部分参与计算，不能提前丢掉
+    tests: [fractionalCurrent]
+  - text: 不足一小时、整小时时格式正确
+    tests: [lessThanHour, wholeHours]
+  - text: 容量为 0、不到 1 分钟、最大输入时都正确
+    tests: [zeroCapacity, underOneMinute, maximum]

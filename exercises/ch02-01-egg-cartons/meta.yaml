@@ -1,0 +1,16 @@
+id: ch02-01-egg-cartons
+title: 鸡蛋装盒
+chapter: ch02
+order: 1
+difficulty: 1
+topics: [整数除法, 取余运算, 字符串拼接]
+version: 1
+requirements:
+  - text: 按「盒数 盒，剩 余下个数 个」的格式返回
+    tests: [example, thousand]
+  - text: 盒数只算装满的，不四舍五入
+    tests: [almostTwo]
+  - text: 正好装满、不到一盒、没有鸡蛋时都正确
+    tests: [exactFit, lessThanOneBox, zero]
+  - text: 最大输入 1000000 个时结果正确
+    tests: [maximum]

@@ -1,0 +1,16 @@
+id: ch09-02-piano-fingers
+title: 电子琴的手指移动
+chapter: ch09
+order: 2
+difficulty: 2
+topics: [while 循环, 取余与整除拆数字, 相邻比较]
+version: 1
+requirements:
+  - text: 按题目示例，把相邻两个琴键的距离加起来
+    tests: [example, otherMelodies]
+  - text: 只有一个琴键（包括 0）时，手指不用移动，返回 0
+    tests: [singleKey]
+  - text: 末尾或中间有 0 的旋律也能算对
+    tests: [zerosInside]
+  - text: int 最大值也能算对
+    tests: [maxValue]

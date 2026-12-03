@@ -1,0 +1,14 @@
+id: ch11-02-bike-shed
+title: 车棚里的车牌号
+chapter: ch11
+order: 2
+difficulty: 2
+topics: [对象数组, null 空位, 新建数组]
+version: 1
+requirements:
+  - text: 按车位顺序列出所有自行车的车牌号，跳过空车位
+    tests: [example, otherShed]
+  - text: 返回数组的长度正好等于停着的车数
+    tests: [exactLength]
+  - text: 车位全空或没有车位时返回空数组
+    tests: [allEmpty, noSlots]

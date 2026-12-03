@@ -1,0 +1,16 @@
+id: ch18-02-allergy-check
+title: 过敏原核对
+chapter: ch18
+order: 2
+difficulty: 2
+topics: [HashSet, contains, 集合与列表配合]
+version: 1
+requirements:
+  - text: 找出在过敏清单里的配料，顺序跟随配料卡
+    tests: [example, orderFollowsIngredients]
+  - text: 重复写的配料只报一次
+    tests: [duplicates]
+  - text: 名字完全相同才算同一种配料（区分大小写）
+    tests: [caseSensitive]
+  - text: 没有危险配料或数组为空时返回空列表，不能返回 null
+    tests: [noOverlap, emptyArrays]

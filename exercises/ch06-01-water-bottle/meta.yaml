@@ -1,0 +1,16 @@
+id: ch06-01-water-bottle
+title: 照着类图写水壶
+chapter: ch06
+order: 1
+difficulty: 1
+topics: [UML 类图, 可见性符号, 构造方法与 getter]
+version: 1
+requirements:
+  - text: 构造方法保存容量，新水壶里一开始没有水
+    tests: [constructorStoresCapacity]
+  - text: fill() 把水壶装满
+    tests: [fillMakesFull, fillOtherCapacity]
+  - text: drink(ml) 让水量减少 ml 毫升
+    tests: [drinkReduces, drinkZero]
+  - text: 要喝的比剩下的多时，水量变成 0，不会变成负数
+    tests: [drinkTooMuch, drinkFromEmpty]

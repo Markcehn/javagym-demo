@@ -1,0 +1,18 @@
+id: ch04-02-stamp-card
+title: 奶茶店的集章卡
+chapter: ch04
+order: 2
+difficulty: 2
+topics: [构造方法与 this, 实例方法改变属性, 整数除法与取余]
+version: 1
+requirements:
+  - text: 构造方法保存持卡人和初始章数，换过的杯数从 0 开始
+    tests: [constructorStores]
+  - text: buy 每杯盖一个章
+    tests: [buyAddsStamps]
+  - text: freeCups 返回能换几杯，不满 10 个章返回 0，且不改变章数
+    tests: [freeCupsExample, notEnoughStamps]
+  - text: redeemAll 只留零头章，换过的杯数可以多次累计
+    tests: [redeemExample, redeemSeveralTimes]
+  - text: 几张卡各自保存章数和换过的杯数
+    tests: [separateCards]

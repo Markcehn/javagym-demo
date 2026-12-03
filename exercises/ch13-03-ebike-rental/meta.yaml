@@ -1,0 +1,18 @@
+id: ch13-03-ebike-rental
+title: 租一辆电量最足的电动车
+chapter: ch13
+order: 3
+difficulty: 3
+topics: [多条件筛选, 找不到返回 null, null 空位, 对象数组]
+version: 1
+requirements:
+  - text: 按题目示例，在指定站点没被预订的车里挑出电量最高的
+    tests: [example, otherFleet]
+  - text: 不合格的车（别的站点或已被预订）电量再高也不选
+    tests: [skipUnqualified]
+  - text: 跳过 null 空位，合格的车在第一个或最后一个位置也能找到
+    tests: [nullSlotsAndEnds]
+  - text: 电量相同时选最靠前的那辆；只有电量为 0 的合格车也要选出来
+    tests: [tiesAndZero]
+  - text: 没有合格的车时返回 null
+    tests: [noneQualifies]

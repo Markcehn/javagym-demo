@@ -1,0 +1,16 @@
+id: ch10-01-pocket-money
+title: 零花钱流水账
+chapter: ch10
+order: 1
+difficulty: 1
+topics: [数组遍历, for-each 循环, 累加]
+version: 1
+requirements:
+  - text: 按题目示例，把开始的钱和每一笔变化加起来
+    tests: [example, otherRecords]
+  - text: 花钱（负数）也要正确计算，余额可以变成负数
+    tests: [negativeChanges]
+  - text: 只有一笔记录时也能正确计算
+    tests: [singleRecord]
+  - text: 没有任何记录时返回开始的钱
+    tests: [emptyRecords]

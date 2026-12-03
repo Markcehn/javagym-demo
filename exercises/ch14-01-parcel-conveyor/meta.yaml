@@ -1,0 +1,16 @@
+id: ch14-01-parcel-conveyor
+title: 包裹传送带走一趟
+chapter: ch14
+order: 1
+difficulty: 1
+topics: [temp 交换, 冒泡排序的一轮, 相邻比较]
+version: 1
+requirements:
+  - text: 按题目示例，走一趟后包裹顺序正确，并返回交换次数
+    tests: [example, otherBelt]
+  - text: 只走一趟，不把整条传送带排好
+    tests: [onlyOnePass]
+  - text: 重量相同的相邻包裹不交换
+    tests: [equalNeighbours]
+  - text: 已经排好、空传送带、只有一个包裹时返回 0 且不出错
+    tests: [sortedEmptySingle]

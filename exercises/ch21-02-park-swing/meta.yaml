@@ -1,0 +1,16 @@
+id: ch21-02-park-swing
+title: 小公园的秋千
+chapter: ch21
+order: 2
+difficulty: 2
+topics: [队列, 轮流处理, 用 List 实现队列]
+version: 1
+requirements:
+  - text: 没荡够的排回队尾，按回家的先后顺序返回名字
+    tests: [example, sliceOne, unevenLastRound]
+  - text: 一轮就荡够（或正好荡够）时直接回家，不再排队
+    tests: [sliceLargeEnough]
+  - text: 没有小朋友返回空 List，只有一个人也正确
+    tests: [emptyAndSingle]
+  - text: 不修改传进来的 kids 和 pushes 数组
+    tests: [inputsUnchanged]

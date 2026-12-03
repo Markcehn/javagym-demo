@@ -1,0 +1,18 @@
+id: ch03-02-running-pace
+title: 跑步配速
+chapter: ch03
+order: 2
+difficulty: 2
+topics: [参数与返回值, 嵌套调用, 整数除法与取余, 字符串拼接]
+version: 1
+requirements:
+  - text: toSeconds 把分秒换算成总秒数
+    tests: [toSecondsBasic]
+  - text: formatTime 返回 分:秒 格式
+    tests: [formatTwoDigits]
+  - text: formatTime 的秒数始终是两位，0 秒和最大值也正确
+    tests: [formatPadding, formatEdges]
+  - text: pace 返回每公里配速
+    tests: [paceExample, paceHalfMarathon, paceOneKm]
+  - text: pace 舍去不足 1 秒的部分
+    tests: [paceRoundDown]

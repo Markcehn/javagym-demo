@@ -1,0 +1,16 @@
+id: ch20-03-alley-parking
+title: 死胡同停车场
+chapter: ch20
+order: 3
+difficulty: 3
+topics: [数组实现栈, top 下标, 数组扩容]
+version: 1
+requirements:
+  - text: push 和 pop 按后进先出的顺序工作，size 和 isEmpty 正确
+    tests: [pushPopOrder, singleCar]
+  - text: 空栈 pop 返回 null，之后还能继续停车
+    tests: [popEmpty]
+  - text: 数组满了时扩容成两倍，车牌和顺序都不丢
+    tests: [growsWhenFull, growsManyTimes]
+  - text: toString 从栈底到栈顶列出现在的车，不包括已经开走的
+    tests: [toStringAfterPop]

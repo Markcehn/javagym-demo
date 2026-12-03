@@ -1,0 +1,16 @@
+id: ch13-01-raffle-ticket
+title: 社区抽奖找中奖券
+chapter: ch13
+order: 1
+difficulty: 1
+topics: [线性查找, 找不到返回 -1, 下标循环]
+version: 1
+requirements:
+  - text: 按题目示例，找到中奖号码所在的位置
+    tests: [example, otherTickets]
+  - text: 中奖券在第一个或最后一个位置也能找到
+    tests: [firstAndLast]
+  - text: 同一个号码出现多次时，返回最靠前的位置
+    tests: [duplicates]
+  - text: 没有中奖券或箱子是空的，返回 -1
+    tests: [notFound]

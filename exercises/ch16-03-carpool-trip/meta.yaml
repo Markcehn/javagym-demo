@@ -1,0 +1,18 @@
+id: ch16-03-carpool-trip
+title: 拼车行程卡片
+chapter: ch16
+order: 3
+difficulty: 3
+topics: [重写 toString, 重写 equals, Integer 与 null, 比较内容]
+version: 1
+requirements:
+  - text: toString 按格式显示起点、终点和时长；打印和字符串拼接时自动用上它
+    tests: [toStringWithMinutes]
+  - text: 时长是 null 时，toString 显示「时长未知」
+    tests: [toStringUnknown]
+  - text: 起点、终点、时长内容都相同的两张卡片 equals 返回 true（时长大于 127 也正确）
+    tests: [equalsSameContent]
+  - text: 任何一项不同时 equals 返回 false；时长一边是 null 时也不抛出异常
+    tests: [equalsDifferent, equalsNullMinutes]
+  - text: 和 null 或其他类型的对象比较时返回 false
+    tests: [equalsOtherTypes]

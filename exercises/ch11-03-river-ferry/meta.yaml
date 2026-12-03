@@ -1,0 +1,18 @@
+id: ch11-03-river-ferry
+title: 小渡船上船检查
+chapter: ch11
+order: 3
+difficulty: 3
+topics: [数量与容量, 对象数组, 类的实例方法]
+version: 1
+requirements:
+  - text: 上船成功时，乘客按顺序坐进下一个空座位，人数加一
+    tests: [boardInOrder]
+  - text: 满员、超重或乘客为 null 时拒绝上船，船上情况不变
+    tests: [refuseWhenFull, refuseOverweight, refuseNull]
+  - text: totalWeight 只统计已经上船的乘客
+    tests: [totalWeight, partlyFilled]
+  - text: heaviestWeight 返回最重乘客的体重
+    tests: [heaviest]
+  - text: 空船时两个查询都返回 0
+    tests: [emptyFerry]

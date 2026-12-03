@@ -1,0 +1,15 @@
+# Committed to git. Secrets go in secrets.toml (git-ignored), never here.
+[server]
+# No server.address here: Streamlit Community Cloud must be able to bind it.
+# On a shared server always start with --server.address localhost (docs/usage.md).
+port = 8501
+headless = true         # do not try to open a browser on the server
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+
+[client]
+showErrorDetails = "none"   # never show Python tracebacks (with server paths) in the browser

@@ -1,0 +1,16 @@
+id: ch12-01-watering-log
+title: 阳台浇花记录
+chapter: ch12
+order: 1
+difficulty: 1
+topics: [charAt, 字符串遍历, 计数]
+version: 1
+requirements:
+  - text: 按题目示例，数出记录里浇过水的天数
+    tests: [example, otherLogs]
+  - text: 大写 W 和小写 w 都算浇过水
+    tests: [mixedCase]
+  - text: 第一天和最后一天也要数到
+    tests: [firstAndLastDay]
+  - text: 空字符串或 null 返回 0
+    tests: [emptyOrNull]

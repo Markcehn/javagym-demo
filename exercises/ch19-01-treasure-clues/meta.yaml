@@ -1,0 +1,16 @@
+id: ch19-01-treasure-clues
+title: 校园寻宝线索
+chapter: ch19
+order: 1
+difficulty: 1
+topics: [链表遍历, 头引用, null 判断]
+version: 1
+requirements:
+  - text: countClues 数出链表一共有几个节点
+    tests: [countExample]
+  - text: 空链表（head 是 null）返回 0，只有一个节点时返回 1
+    tests: [countEdgeCases]
+  - text: findPosition 返回地点第一次出现的位置（从 1 开始），第一个和最后一个节点都能找到
+    tests: [findExisting, findFirstOfDuplicates]
+  - text: 找不到或链表为空时返回 -1
+    tests: [findMissing]

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "java-gym"
+version = "0.1.0"
+description = "Original Java practice platform with automatic judging"
+requires-python = ">=3.12"
+# Direct dependencies. Exact versions of everything (incl. transitive) are in requirements.lock.
+dependencies = [
+    "streamlit==1.65.0",
+    "streamlit-ace==0.1.1",
+    "PyYAML==6.0.3",
+    "SQLAlchemy==2.0.54",
+    "alembic==1.20.0",
+    "psycopg[binary]==3.3.6",  # Postgres driver for the cloud database (Neon)
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+
+[tool.setuptools]
+packages = ["app", "catalog", "judge", "storage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
